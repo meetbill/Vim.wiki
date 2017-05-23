@@ -4,6 +4,17 @@ Welcome to the Vim wiki!
 ```
 :set filetype?
 ```
+查看文件格式，:set fileformat=unix
+
+## VIM查看文件编码
+执行程序发现输出的中文乱码，可以看下文件的编码方式
+```
+:set fileencoding
+```
+在Vim中直接进行转换文件编码,比如将一个文件转换成utf-8格式
+```
+:set fileencoding=utf-8
+```
 ## 格式化中文文档
 ```
 :Pangu
