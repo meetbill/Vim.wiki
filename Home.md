@@ -29,3 +29,9 @@ Welcome to the Vim wiki!
 * 连续的句号自动转省略号。
 * 感叹号、问号最多允许连续重复 3 次。
 * 其他中文标点符号不允许重复出现。
+
+## 其他
+### 修改下状态栏显示
+```
+set statusline=%F%m%r%h%w\ [FORMAT=%{&ff}]\ [TYPE=%Y]\ [POS=%l,%v][%p%%]\ %{strftime(\"%d/%m/%y\ -\ %H:%M\")}
+```
