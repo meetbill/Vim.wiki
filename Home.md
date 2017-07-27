@@ -31,7 +31,12 @@ Welcome to the Vim wiki!
 * 其他中文标点符号不允许重复出现。
 
 ## 其他
-### 修改下状态栏显示
+### 粘贴代码时
+
+因为vim开启了自动缩进，粘贴代码时会错位，粘贴代码时可以如下操作
 ```
-set statusline=%F%m%r%h%w\ [FORMAT=%{&ff}]\ [TYPE=%Y]\ [POS=%l,%v][%p%%]\ %{strftime(\"%d/%m/%y\ -\ %H:%M\")}
+# 要粘贴代码时
+:set paste
+# 粘贴完后
+:set nopaste
 ```
