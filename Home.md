@@ -1,4 +1,6 @@
-Welcome to the Vim wiki!
+## 建议
+
+建议升级到vim 7.4(vim7.2时添加markdown目录和pangu插件会有影响)
 
 ## VIM检查文件类型
 ```
