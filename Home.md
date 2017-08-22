@@ -2,6 +2,15 @@
 
 建议升级到vim 7.4(vim7.2时添加markdown目录和pangu插件会有影响)
 
+## 其他方式下载vim
+
+```
+curl -o vim.zip https://codeload.github.com/BillWang139967/Vim/zip/master
+unzip vim.zip
+cd Vim-master
+bash start_vim.sh
+```
+
 ## VIM检查文件类型
 ```
 :set filetype?
