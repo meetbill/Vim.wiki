@@ -1,6 +1,7 @@
 ## 建议
 
-建议升级到vim 7.4(vim7.2时添加markdown目录和pangu插件会有影响)
+> * 建议升级到vim 7.4(vim7.2时添加markdown目录和pangu插件会有影响)
+> * 君子性非异也 善假于物也
 
 ## 其他方式下载vim
 
