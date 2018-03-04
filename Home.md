@@ -1,9 +1,21 @@
+
+<!-- vim-markdown-toc GFM -->
+* [建议](#建议)
+* [其他方式下载 Vim](#其他方式下载-vim)
+* [Vim 检查文件类型](#vim-检查文件类型)
+* [Vim 查看文件编码](#vim-查看文件编码)
+* [格式化中文文档](#格式化中文文档)
+* [其他](#其他)
+    * [粘贴代码时](#粘贴代码时)
+
+<!-- vim-markdown-toc -->
+
 ## 建议
 
 > * 建议升级到vim 7.4(vim7.2时添加markdown目录和pangu插件会有影响)
 > * 君子性非异也 善假于物也
 
-## 其他方式下载vim
+## 其他方式下载 Vim
 
 ```
 curl -o vim.zip https://codeload.github.com/BillWang139967/Vim/zip/master
@@ -12,13 +24,13 @@ cd Vim-master
 bash start_vim.sh
 ```
 
-## VIM检查文件类型
+## Vim 检查文件类型
 ```
 :set filetype?
 ```
 查看文件格式，:set fileformat=unix
 
-## VIM查看文件编码
+## Vim 查看文件编码
 执行程序发现输出的中文乱码，可以看下文件的编码方式
 ```
 :set fileencoding
