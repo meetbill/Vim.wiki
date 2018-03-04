@@ -12,7 +12,7 @@
 
 ## 建议
 
-> * 建议升级到vim 7.4(vim7.2时添加markdown目录和pangu插件会有影响)
+> * 建议升级到 Vim 7.4(Vim7.2时添加 markdown 目录和 pangu 插件会有影响)
 > * 君子性非异也 善假于物也
 
 ## 其他方式下载 Vim
@@ -35,7 +35,7 @@ bash start_vim.sh
 ```
 :set fileencoding
 ```
-在Vim中直接进行转换文件编码,比如将一个文件转换成utf-8格式
+在 Vim 中直接进行转换文件编码,比如将一个文件转换成 utf-8 格式
 ```
 :set fileencoding=utf-8
 ```
@@ -57,7 +57,7 @@ bash start_vim.sh
 ## 其他
 ### 粘贴代码时
 
-因为vim开启了自动缩进，粘贴代码时会错位，粘贴代码时可以如下操作
+因为 Vim 开启了自动缩进，粘贴代码时会错位，粘贴代码时可以如下操作
 ```
 # 要粘贴代码时
 :set paste
