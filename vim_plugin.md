@@ -43,6 +43,7 @@
 > * vim-indexed-search
 > * vim-json
 > * vim-multiple-cursors
+> * [vim-markdown-toc 生成 TOC 插件](https://github.com/mzlogin/vim-markdown-toc)
 > * vim-operator-user
 > * vim-pasta
 > * vim-pathogen
