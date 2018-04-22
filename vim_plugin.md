@@ -1,7 +1,7 @@
 > * YCM-Generator
 > * YankRing.vim
 > * YouCompleteMe
-> * a.vim
+> * a.vim  实现.cpp和.h快速切换
 > * ack.vim
 > * ag.vim
 > * better-indent-support-for-php-with-html
@@ -17,6 +17,7 @@
 > * indentLine
 > * jellybeans.vim
 > * molokai
+> * [mru 查看最近文件](https://www.vim.org/scripts/script.php?script_id=521)
 > * neomru.vim
 > * nerdcommenter
 > * nerdtree-git-plugin
