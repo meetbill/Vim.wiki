@@ -32,6 +32,7 @@
 > * ultisnips 代码块引擎
 > * undotree
 > * [pyflakes python 语法检查](https://github.com/kevinw/pyflakes-vim)
+> * [python-fold 代码折叠](https://www.vim.org/scripts/script.php?script_id=1735)
 > * vim-airline-themes
 > * vim-airline
 > * vim-better-whitespace
