@@ -12,8 +12,11 @@
         * [粘贴代码时](#粘贴代码时)
         * [空格和 TAB 转换](#空格和-tab-转换)
         * [多行注释](#多行注释)
-* [4 其他](#4-其他)
+* [4 MAC 相关](#4-mac-相关)
     * [4.1 Mac 升级 Vim](#41-mac-升级-vim)
+    * [4.2 MAC 上 Ctags 使用](#42-mac-上-ctags-使用)
+        * [(1) 重新安装 ctags](#1-重新安装-ctags)
+        * [(2) 修改配置文件](#2-修改配置文件)
 
 <!-- vim-markdown-toc -->
 
@@ -105,7 +108,7 @@ TAB 替换为空格：
 ```
 line1,line2s/^/#/g
 ```
-## 4 其他
+## 4 MAC 相关
 ### 4.1 Mac 升级 Vim
 默认升级的 Vim 是 python3 支持，如果需要添加 python2 support
 ```
@@ -113,3 +116,30 @@ brew install vim --with-python@2
 ```
 具体参数可以通过 `brew info vim`查看
 
+### 4.2 MAC 上 Ctags 使用
+
+Mac 上使用ctags时遇到报错：
+
+`ctags: illegal option -- R`
+
+问题在于Mac预装的Ctags是mac自己的版本，而我们通常所说的ctags是指Exuberant Ctags。上面这个-R的命令就是后者才能用的。
+
+解决方案是重新安装Exuberant 版的ctags：
+
+#### (1) 重新安装 ctags
+```
+brew install ctags
+alias ctags="`brew --prefix`/bin/ctags"
+# 测试
+ctags -R
+```
+成功后将 alias ctags 信息写入到 shell 的配置文件中即可
+
+#### (2) 修改配置文件
+
+修改 `~/.vimrc`
+
+```
+let Tlist_Ctags_Cmd = 'ctags' 
+```
+将 Tlist_ctags_cmd 项修改为 'ctags'
