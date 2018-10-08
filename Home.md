@@ -18,6 +18,8 @@
     * [4.2 MAC 上 Ctags 使用](#42-mac-上-ctags-使用)
         * [(1) 重新安装 ctags](#1-重新安装-ctags)
         * [(2) 修改配置文件](#2-修改配置文件)
+* [5 常见问题](#5-常见问题)
+    * [5.1 中文乱码](#51-中文乱码)
 
 <!-- vim-markdown-toc -->
 
@@ -158,3 +160,11 @@ ctags -R
 let Tlist_Ctags_Cmd = 'ctags' 
 ```
 将 Tlist_ctags_cmd 项修改为 'ctags'
+
+## 5 常见问题
+
+### 5.1 中文乱码
+修改 ~/.vimrc 文件，增加如下内容
+```
+set encoding=utf-8
+```
