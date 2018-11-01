@@ -19,7 +19,10 @@
         * [(1) 重新安装 ctags](#1-重新安装-ctags)
         * [(2) 修改配置文件](#2-修改配置文件)
 * [5 常见问题](#5-常见问题)
-    * [5.1 中文乱码](#51-中文乱码)
+    * [5.1 提示没有 git](#51-提示没有-git)
+        * [错误提示](#错误提示)
+        * [解决方法](#解决方法)
+    * [5.2 中文乱码](#52-中文乱码)
 
 <!-- vim-markdown-toc -->
 
@@ -162,9 +165,20 @@ let Tlist_Ctags_Cmd = 'ctags'
 将 Tlist_ctags_cmd 项修改为 'ctags'
 
 ## 5 常见问题
+### 5.1 提示没有 git
+#### 错误提示
+```
+vim-gitgutter: cannot find git. Please set g:gitgutter_git_executable.
+Press ENTER or type command to continue
+```
+#### 解决方法
+下列方法二选一
+> * 在服务器上安装 git
+> * 删除 ~/.vim/bundle/vim-gitgutter 目录
 
-### 5.1 中文乱码
+### 5.2 中文乱码
 修改 ~/.vimrc 文件，增加如下内容
 ```
 set encoding=utf-8
 ```
+
