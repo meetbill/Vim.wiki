@@ -2,7 +2,10 @@
 <!-- vim-markdown-toc GFM -->
 
 * [1 建议](#1-建议)
-* [2 下载](#2-下载)
+* [2 部署](#2-部署)
+    * [2.1 Git 进行下载安装](#21-git-进行下载安装)
+    * [2.2 Curl 进行下载安装](#22-curl-进行下载安装)
+    * [2.3 卸载](#23-卸载)
 * [3 Vim IDE 功能](#3-vim-ide-功能)
     * [3.1 Vim 原生功能](#31-vim-原生功能)
     * [3.2 快捷键功能](#32-快捷键功能)
@@ -36,13 +39,45 @@
 > * 建议升级到 Vim 7.4(Vim7.2 时添加 markdown 目录和 pangu 插件会有影响）
 > * 君子性非异也 善假于物也
 
-## 2 下载
+## 2 部署
+
+> * 本 Vim 可以重复安装
+> * 普通用户执行程序时需要有 sudo 权限
+
+### 2.1 Git 进行下载安装
+```
+#git clone https://github.com/meetbill/Vim.git
+#chmod 777 -R Vim
+#cd Vim
+#./start_vim.sh
+```
+**常见问题**
+
+使用 Git clone 失败
 
 ```
-curl -o vim.zip https://codeload.github.com/BillWang139967/Vim/zip/master
-unzip vim.zip
-cd Vim-master
-bash start_vim.sh
+[root@localhost ~]# git clone https://github.com/meetbill/Vim.git
+Initialized empty Git repository in /root/Vim/.git/
+error:  while accessing https://github.com/meetbill/Vim.git/info/refs
+
+fatal: HTTP request failed
+```
+解决方法
+```
+#git config --global http.sslVerify false
+```
+### 2.2 Curl 进行下载安装
+
+```
+#curl -o vim.zip https://codeload.github.com/meetbill/Vim/zip/master
+#unzip vim.zip
+#cd Vim-master
+#bash start_vim.sh
+```
+### 2.3 卸载
+```
+#cd ~
+#rm -rf .vim*
 ```
 ## 3 Vim IDE 功能
 
