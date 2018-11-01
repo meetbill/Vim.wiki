@@ -3,8 +3,9 @@
 
 * [1 建议](#1-建议)
 * [2 部署](#2-部署)
-    * [2.1 Git 进行下载安装](#21-git-进行下载安装)
-    * [2.2 Curl 进行下载安装](#22-curl-进行下载安装)
+    * [2.1 wget 下载（建议）](#21-wget-下载建议)
+    * [2.2 Git 进行下载安装](#22-git-进行下载安装)
+    * [2.3 Curl 进行下载安装](#23-curl-进行下载安装)
     * [2.3 卸载](#23-卸载)
 * [3 Vim IDE 功能](#3-vim-ide-功能)
     * [3.1 Vim 原生功能](#31-vim-原生功能)
@@ -44,7 +45,14 @@
 > * 本 Vim 可以重复安装
 > * 普通用户执行程序时需要有 sudo 权限
 
-### 2.1 Git 进行下载安装
+### 2.1 wget 下载（建议）
+
+```
+wget https://github.com/meetbill/Vim/archive/V1.1.1.tar.gz
+```
+
+### 2.2 Git 进行下载安装
+
 ```
 #git clone https://github.com/meetbill/Vim.git
 #chmod 777 -R Vim
@@ -66,7 +74,7 @@ fatal: HTTP request failed
 ```
 #git config --global http.sslVerify false
 ```
-### 2.2 Curl 进行下载安装
+### 2.3 Curl 进行下载安装
 
 ```
 #curl -o vim.zip https://codeload.github.com/meetbill/Vim/zip/master
