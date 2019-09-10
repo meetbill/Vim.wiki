@@ -1,3 +1,6 @@
+## Vim
+
+[![Stargazers over time](https://starchart.cc/meetbill/Vim.svg)](https://starchart.cc/meetbill/Vim)
 
 <!-- vim-markdown-toc GFM -->
 
@@ -14,13 +17,14 @@
     * [3.4 命令行模式下功能](#34-命令行模式下功能)
     * [3.5 一般模式下功能](#35-一般模式下功能)
 * [4 Vim 常用操作](#4-vim-常用操作)
-    * [匹配特定的行进行操作](#匹配特定的行进行操作)
-    * [检查文件类型](#检查文件类型)
-    * [Vim 查看文件编码](#vim-查看文件编码)
-    * [粘贴代码时](#粘贴代码时)
-    * [空格和 TAB 转换](#空格和-tab-转换)
-    * [多行注释](#多行注释)
-    * [删除文件中的空行](#删除文件中的空行)
+    * [4.1 匹配特定的行进行操作](#41-匹配特定的行进行操作)
+    * [4.2 检查文件类型](#42-检查文件类型)
+    * [4.3 Vim 查看文件编码](#43-vim-查看文件编码)
+    * [4.4 粘贴代码时](#44-粘贴代码时)
+    * [4.5 空格和 TAB 转换](#45-空格和-tab-转换)
+    * [4.6 多行注释](#46-多行注释)
+    * [4.7 删除文件中的空行](#47-删除文件中的空行)
+    * [4.8 Vim 中显示不可见字符](#48-vim-中显示不可见字符)
 * [5 MAC 相关](#5-mac-相关)
     * [5.1 Mac 升级 Vim](#51-mac-升级-vim)
     * [5.2 MAC 上 Ctags 使用](#52-mac-上-ctags-使用)
@@ -118,18 +122,18 @@ fatal: HTTP request failed
     <F8> : gdb
             直接按<F8>可以直接进入 gdb 调试状态
 
-    <F9> : Generate tags [目前此功能已下线]
+    <F9> : Generate tags 『目前此功能已下线』
             在代码间跳来跳去。先按<F9>生成 tag 数据库。将会在项目的当前目录下生成 tags 文件。
             此时将光标放在某个函数调用上，按<Ctrl>+] 就会跳到函数的定义处，按<Ctrl>+o 就会跳回来。
 
-    <F10> : HLUDSync  [目前此功能已下线]
+    <F10> : HLUDSync  『目前此功能已下线』
             按<F10>可以生成 cscope 的数据库文件 cscope.out，再使用",sa"(:cs add cscope.out) 添加数据库文件。
             当下次启动 VIM 的时候就会自动加载当前目录下的 cscope 数据库文件。
             在.vimrc 里面定义了使用 cscope 的快捷键，比如将光标放在某个函数上使用命令",sc"就可以查看这个函数被哪些函数调用过，
 
     <F11> :genfiletags.sh
 
-    <F12>add cscope.out [目前此功能已下线]
+    <F12>add cscope.out 『目前此功能已下线』
             在查找文件之前要生成文件数据库，
             按<F12>将会在项目的当前目录下生成 tags.filename 文件，所以最好是在项目的根目录下按<F12>。再按<F5>就可以使用通配符查找文件了。
 
@@ -174,17 +178,17 @@ fatal: HTTP request failed
 * 普通模式下（进入命令行模式）:
     * 空格 点击空格会自动在命令行添加":"
 ## 4 Vim 常用操作
-### 匹配特定的行进行操作
+### 4.1 匹配特定的行进行操作
 
 vim 匹配特定的行并删除它
 `:g/pattern/d`
-### 检查文件类型
+### 4.2 检查文件类型
 ```
 :set filetype?
 ```
 查看文件格式，:set fileformat=unix
 
-### Vim 查看文件编码
+### 4.3 Vim 查看文件编码
 执行程序发现输出的中文乱码，可以看下文件的编码方式
 ```
 :set fileencoding
@@ -193,7 +197,7 @@ vim 匹配特定的行并删除它
 ```
 :set fileencoding=utf-8
 ```
-### 粘贴代码时
+### 4.4 粘贴代码时
 
 因为 Vim 开启了自动缩进，粘贴代码时会错位，粘贴代码时可以如下操作
 ```
@@ -202,7 +206,7 @@ vim 匹配特定的行并删除它
 # 粘贴完后
 :set nopaste
 ```
-### 空格和 TAB 转换
+### 4.5 空格和 TAB 转换
 
 在.vimrc 中添加以下代码后，重启 vim 即可实现按 TAB 产生 4 个空格 (Vim IDE 中已添加）
 ```
@@ -225,14 +229,14 @@ TAB 替换为空格：
 ```
 注：加！是用于处理非空白字符之后的 TAB，即所有的 TAB，若不加！，则只处理行首的 TAB。
 
-### 多行注释
+### 4.6 多行注释
 
 命令行模式下，注释掉 line1 与 line2 之间的行
 ```
 line1,line2s/^/#/g
 ```
 
-### 删除文件中的空行
+### 4.7 删除文件中的空行
 如果需要删除文章中的空行，可以使用一下语句：
 ```
 :g/^\s*$/d
@@ -242,9 +246,21 @@ line1,line2s/^/#/g
 ```
 g ：全区命令
 / ：分隔符
-^\s*$ ：匹配空行，其中^表示行首，\s表示空字符，包括空格和制表符，*重复0到n个前面的字符，$表示行尾。连起来就是匹配只有空字符的行，也就是空行。
+^\s*$ ：匹配空行，其中 ^ 表示行首，\s 表示空字符，包括空格和制表符，*重复 0 到 n 个前面的字符，$ 表示行尾。连起来就是匹配只有空字符的行，也就是空行。
 /d ：删除该行
 ```
+### 4.8 Vim 中显示不可见字符
+
+> 将不可见的字符显示
+```
+:set invlist
+```
+> 回到正常的模式
+```
+:set nolist
+```
+同时在 Linux 中，cat -A file 可以把文件中的所有可见的和不可见的字符都显示出来
+
 ## 5 MAC 相关
 ### 5.1 Mac 升级 Vim
 默认升级的 Vim 是 python3 支持，如果需要添加 python2 support
@@ -255,13 +271,13 @@ brew install vim --with-python@2
 
 ### 5.2 MAC 上 Ctags 使用
 
-Mac 上使用ctags时遇到报错：
+Mac 上使用 ctags 时遇到报错：
 
 `ctags: illegal option -- R`
 
-问题在于Mac预装的Ctags是mac自己的版本，而我们通常所说的ctags是指Exuberant Ctags。上面这个-R的命令就是后者才能用的。
+问题在于 Mac 预装的 Ctags 是 mac 自己的版本，而我们通常所说的 ctags 是指 Exuberant Ctags。上面这个 -R 的命令就是后者才能用的。
 
-解决方案是重新安装Exuberant 版的ctags：
+解决方案是重新安装 Exuberant 版的 ctags：
 
 #### (1) 重新安装 ctags
 ```
@@ -277,7 +293,7 @@ ctags -R
 修改 `~/.vimrc`
 
 ```
-let Tlist_Ctags_Cmd = 'ctags' 
+let Tlist_Ctags_Cmd = 'ctags'
 ```
 将 Tlist_ctags_cmd 项修改为 'ctags'
 
@@ -300,3 +316,4 @@ set encoding=utf-8
 ```
 ## 附录
 > * Vim 课外阅读 --[笨方法学 Vimscript](http://learnvimscriptthehardway.onefloweroneworld.com/)
+
