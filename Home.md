@@ -122,7 +122,7 @@ fatal: HTTP request failed
     <F8> : gdb
             直接按<F8>可以直接进入 gdb 调试状态
 
-    <F9> : Generate tags 『目前此功能已下线』
+    <F9> : Generate tags
             在代码间跳来跳去。先按<F9>生成 tag 数据库。将会在项目的当前目录下生成 tags 文件。
             此时将光标放在某个函数调用上，按<Ctrl>+] 就会跳到函数的定义处，按<Ctrl>+o 就会跳回来。
 
