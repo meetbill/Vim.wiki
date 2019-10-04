@@ -62,3 +62,4 @@
 > * vim-togglemouse
 > * vim-togglenumber
 > * vim-visual-star-search
+> * [DrawIt](https://github.com/vim-scripts/DrawIt) Vim 画图插件
