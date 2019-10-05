@@ -148,7 +148,7 @@ fatal: HTTP request failed
 ### 3.4 命令行模式下功能
 
 * 命令行模式输入（画图是 Vim 普通模式下画图，画图时可以随时切换 Vim 编辑模式）
-    * :DIstart 可以进行画图
+    * :DIstart 可以进行画图（开启 DrawIt 模式）
     * :DIstop 进行关闭
 ```
 +--------+---------+----------+
@@ -159,6 +159,9 @@ fatal: HTTP request failed
 | [End]  |    下   |[PageDown]|
 +--------+---------+----------+
 
+向下的箭头（v）, 向上的箭头（^）
+
+备注：DrawIt 模式下如果想上下左右移动而不是想画图的话，需要使用 h（左）j（下）k（上）l（右）
 ```
 
 * 命令行模式输入
@@ -316,4 +319,5 @@ set encoding=utf-8
 ```
 ## 附录
 > * Vim 课外阅读 --[笨方法学 Vimscript](http://learnvimscriptthehardway.onefloweroneworld.com/)
+
 
