@@ -52,7 +52,7 @@
 ### 2.1 wget 下载（建议）
 
 ```
-wget https://github.com/meetbill/Vim/archive/V1.1.1.tar.gz
+wget -O V1.1.1.tar.gz https://github.com/meetbill/Vim/archive/V1.1.1.tar.gz
 ```
 
 ### 2.2 Git 进行下载安装
