@@ -78,6 +78,12 @@ fatal: HTTP request failed
 ```
 #git config --global http.sslVerify false
 ```
+如果还是提示如上错误
+
+> 尝试更新 nss
+```
+yum update nss nss-util nspr
+```
 ### 2.3 Curl 进行下载安装
 
 ```
