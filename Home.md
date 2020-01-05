@@ -30,6 +30,7 @@
     * [5.2 MAC 上 Ctags 使用](#52-mac-上-ctags-使用)
         * [(1) 重新安装 ctags](#1-重新安装-ctags)
         * [(2) 修改配置文件](#2-修改配置文件)
+    * [5.3 Mac 上 iTerm2 主题](#53-mac-上-iterm2-主题)
 * [6 常见问题](#6-常见问题)
     * [6.1 提示没有 git](#61-提示没有-git)
         * [错误提示](#错误提示)
@@ -306,6 +307,13 @@ let Tlist_Ctags_Cmd = 'ctags'
 ```
 将 Tlist_ctags_cmd 项修改为 'ctags'
 
+### 5.3 Mac 上 iTerm2 主题
+
+> 建议设置为 Tango Dark
+```
+写 python 的时候，Vim 会进行代码检查，使用这个主题，代码检查标记的红色时，也可以看清楚代码 
+```
+
 ## 6 常见问题
 ### 6.1 提示没有 git
 #### 错误提示
@@ -325,5 +333,4 @@ set encoding=utf-8
 ```
 ## 附录
 > * Vim 课外阅读 --[笨方法学 Vimscript](http://learnvimscriptthehardway.onefloweroneworld.com/)
-
 
