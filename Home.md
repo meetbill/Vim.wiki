@@ -334,5 +334,8 @@ Press ENTER or type command to continue
 set encoding=utf-8
 ```
 ## 附录
-> * Vim 课外阅读 --[笨方法学 Vimscript](http://learnvimscriptthehardway.onefloweroneworld.com/)
+> * Vim 课外阅读
+>   * 笨方法学 Vimscript
+>   * [VimL 语言编程指北路](https://github.com/lymslive/vimllearn/blob/master/p/vim-script-guide-book-zh-cn.pdf)--PDF & 源仓库
+>   * [VimL 语言编程指北路--gitbook](https://dxsm.github.io/books/vimL/)
 
