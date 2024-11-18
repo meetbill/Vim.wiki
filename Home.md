@@ -315,6 +315,16 @@ let Tlist_Ctags_Cmd = 'ctags'
 ```
 写 python 的时候，Vim 会进行代码检查，使用这个主题，代码检查标记的红色时，也可以看清楚代码 
 ```
+### 5.4 插入模式报错
+
+报错 `Error detected while processing function <SNR>49_HighLightEOLWhitespaceExceptionCurrentLine: line   1: E461: Illegal variable name: a:exclude_current_line_eol_whitespace_pattern Press ENTER or type command to continue.`
+
+https://github.com/macvim-dev/macvim/issues/865
+
+```
+将 .Vim/bundle/vim-better-whitespace 目录删除即可
+```
+
 
 ## 6 常见问题
 ### 6.1 提示没有 git
