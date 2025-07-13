@@ -14,3 +14,7 @@ Please do not report bugs unless you're using at least Vim 8.1.2269 or Neovim 0.
 ```
 let g:go_version_warning = 0
 ```
+## 2.2 函数提示
+```
+vim-go: could not find 'gopls'. Run :GoInstallBinaries to fix it
+```
