@@ -18,3 +18,33 @@ let g:go_version_warning = 0
 ```
 vim-go: could not find 'gopls'. Run :GoInstallBinaries to fix it
 ```
+打开vim-go项目目录下的plugin/go.vim可以找到：
+```
+" these packages are used by vim-go and can be automatically installed if
+" needed by the user with GoInstallBinaries.
+let s:packages = {
+      \ 'asmfmt':        ['github.com/klauspost/asmfmt/cmd/asmfmt'],
+      \ 'dlv':           ['github.com/go-delve/delve/cmd/dlv'],
+      \ 'errcheck':      ['github.com/kisielk/errcheck'],
+      \ 'fillstruct':    ['github.com/davidrjenni/reftools/cmd/fillstruct'],
+      \ 'gocode':        ['github.com/mdempsky/gocode', {'windows': ['-ldflags', '-H=windowsgui']}],
+      \ 'gocode-gomod':  ['github.com/stamblerre/gocode'],
+      \ 'godef':         ['github.com/rogpeppe/godef'],
+      \ 'gogetdoc':      ['github.com/zmb3/gogetdoc'],
+      \ 'goimports':     ['golang.org/x/tools/cmd/goimports'],
+      \ 'golint':        ['golang.org/x/lint/golint'],
+      \ 'gopls':         ['golang.org/x/tools/cmd/gopls'],
+      \ 'gometalinter':  ['github.com/alecthomas/gometalinter'],
+      \ 'golangci-lint': ['github.com/golangci/golangci-lint/cmd/golangci-lint'],
+      \ 'gomodifytags':  ['github.com/fatih/gomodifytags'],
+      \ 'gorename':      ['golang.org/x/tools/cmd/gorename'],
+      \ 'gotags':        ['github.com/jstemmer/gotags'],
+      \ 'guru':          ['golang.org/x/tools/cmd/guru'],
+      \ 'impl':          ['github.com/josharian/impl'],
+      \ 'keyify':        ['honnef.co/go/tools/cmd/keyify'],
+      \ 'motion':        ['github.com/fatih/motion'],
+      \ 'iferr':         ['github.com/koron/iferr'],
+\ }
+```
+如注释所言，:GoInstallBinaries实际上是把这些二进制文件安装到本地，由于golang.org被墙了，所以相关工具无法下载。
+即使是github上的项目，克隆速度也慢得感人，所以还是手动下载安装。
