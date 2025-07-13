@@ -46,5 +46,6 @@ let s:packages = {
       \ 'iferr':         ['github.com/koron/iferr'],
 \ }
 ```
-如注释所言，:GoInstallBinaries实际上是把这些二进制文件安装到本地，由于golang.org被墙了，所以相关工具无法下载。
-即使是github上的项目，克隆速度也慢得感人，所以还是手动下载安装。
+如注释所言，:GoInstallBinaries实际上是把这些二进制文件安装到本地
+
+安装到的目录为 `go env` 命令中的 `$GOPATH/bin` 中
