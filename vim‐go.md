@@ -52,3 +52,21 @@ let s:packages = {
 
 * GOROOT：GOROOT就是Go的安装目录，（类似于java的JDK）
 * GOPATH：GOPATH是我们的工作空间,保存go项目代码和第三方依赖包
+
+安装之后，会在 `$GOPATH/bin` 目录下看到如下文件
+```
+-rwxrwxr-x 1 work work  2790020 7月  13 16:46 asmfmt
+-rwxrwxr-x 1 work work 20479363 7月  13 16:42 dlv
+-rwxrwxr-x 1 work work  6743211 7月  13 16:41 errcheck
+-rwxrwxr-x 1 work work  6573622 7月  13 16:40 fillstruct
+-rwxrwxr-x 1 work work  7961924 7月  13 16:40 godef
+-rwxrwxr-x 1 work work 57474288 7月  13 16:44 golangci-lint
+-rwxrwxr-x 1 work work  3631869 7月  13 16:45 gomodifytags
+-rwxrwxr-x 1 work work 39363164 7月  13 16:39 gopls
+-rwxrwxr-x 1 work work  3033492 7月  13 16:43 gotags
+-rwxrwxr-x 1 work work  2653183 7月  13 16:43 iferr
+-rwxrwxr-x 1 work work  6429856 7月  13 16:44 impl
+-rwxrwxr-x 1 work work  3402016 7月  13 16:41 motion
+-rwxrwxr-x 1 work work 12725758 7月  13 16:38 revive
+-rwxrwxr-x 1 work work 14508202 7月  13 16:45 staticcheck
+```
