@@ -49,3 +49,6 @@ let s:packages = {
 如注释所言，:GoInstallBinaries实际上是把这些二进制文件安装到本地
 
 安装到的目录为 `go env` 命令中的 `$GOPATH/bin` 中
+
+* GOROOT：GOROOT就是Go的安装目录，（类似于java的JDK）
+* GOPATH：GOPATH是我们的工作空间,保存go项目代码和第三方依赖包
